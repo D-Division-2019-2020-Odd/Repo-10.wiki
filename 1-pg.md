@@ -2,7 +2,9 @@
 
 ## D division group 10
 
-### need statement:cup crushing machine
+### Welcome!!!
+
+### Need statement:cup crushing machine
 
 At present cup is being crushed manually which employs more time and more man power. This cup crusher can crush the
 cup and an operator is required to handle the machine during the crushing process. It can be used to crush two cups in
