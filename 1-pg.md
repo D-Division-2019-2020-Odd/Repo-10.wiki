@@ -77,13 +77,13 @@ fabricated.
 
 ![differents types of crushers ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1hdbC6lkGCFt-pr_IZhfy6XXkwp0Uh1Ohd-glf9HVB2iqYpfYxw)
 
-| SI No. | Components used |  Mechanism | links |
+| SI No. | Components used | Mechanism | links |
 |--------|-----------------|------------|-------|
-|--------|Electronics|Mechanical|-------|
-|1|   |   |   |   |   |
-|2|   |   |   |   |   |
-|3|   |   |   |   |   |
-|4|   |   |   |   |   |
+|--------| Electronic & Mechanical |-------|-------|
+|1|   |   |   |   |   |   |
+|2|   |   |   |   |   |   |
+|3|   |   |   |   |   |   |
+|4|   |   |   |   |   |   |
 
     
 
