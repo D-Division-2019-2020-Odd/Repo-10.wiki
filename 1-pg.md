@@ -69,7 +69,6 @@ fabricated.
 [can crushing machine ](https://www.youtube.com/watch?v=PwG1gSSPr_M)
 
 [electrical can crushing machine](https://www.youtube.com/watch?v=B1aQJFModws)
-
 ![automatic crusher model](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrmFG2u0RgRUln3egqff6cigphchnY-ONmLAJzIHAUt9XTH-EQ)
 
 ![crusher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDXElI46euaB6n20YkZiiz4FNYuv-vJ_wrZmx7JfaYt_zJlfLH)
@@ -78,8 +77,13 @@ fabricated.
 
 ![differents types of crushers ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1hdbC6lkGCFt-pr_IZhfy6XXkwp0Uh1Ohd-glf9HVB2iqYpfYxw)
 
-
-      
+| SI No. | Components used |  Mechanism | links |
+|--------|-----------------|------------|-------|
+|--------|Electronics|Mechanical|-------|-------|
+|1|   |   |   |   |
+|2|   |   |   |   |
+|3|   |   |   |   |
+|4|   |   |   |   |
 
     
 
