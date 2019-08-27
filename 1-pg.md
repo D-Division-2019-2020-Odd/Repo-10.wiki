@@ -79,7 +79,7 @@ fabricated.
 
 | SI No. | Components used |  Mechanism | links |
 |--------|-----------------|------------|-------|
-|--------|Electronics|Mechanical|-------|-------|
+|--------|ElectronicsMechanical|-------|-------|
 |1|   |   |   |   |
 |2|   |   |   |   |
 |3|   |   |   |   |
