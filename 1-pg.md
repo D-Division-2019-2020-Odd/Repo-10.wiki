@@ -78,7 +78,7 @@ fabricated.
 
 ![differents types of crushers ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1hdbC6lkGCFt-pr_IZhfy6XXkwp0Uh1Ohd-glf9HVB2iqYpfYxw)
 
-## 4. |sl.no||components or parts used||mechanism/working principle identified||links|
+## 4. ### |sl.no||components or parts used||mechanism/working principle identified||links|
       
 
     
