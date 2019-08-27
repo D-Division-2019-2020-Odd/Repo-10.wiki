@@ -78,7 +78,14 @@ fabricated.
 
 ![differents types of crushers ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1hdbC6lkGCFt-pr_IZhfy6XXkwp0Uh1Ohd-glf9HVB2iqYpfYxw)
 
-### 4. REFERENCE
+4. |sl.no||components or parts used||mechanism/working principle identified||links|
+      
+
+    
+
+
+
+### 5. REFERENCE
 
 1. V. Jayakumar –“KINEMATICS OF MACHINERY”(2011)-5th edition-LakshmiPublications, Definition and basic conceptsQuick return mechanism-pp1.42.
 
