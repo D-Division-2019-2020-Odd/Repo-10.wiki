@@ -12,7 +12,19 @@ Keywords: Cup crusher machine,
 Components, Belt Pulley, Quick return
 mechanism
 
-## This idea is being extracted from can crushing machine by the team as a template for cup crushing machine. 
+## This idea is being extracted from can crushing machine by the team as a template for cup crushing machine.
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 ## 1. INTRODUCTION
 The Can crushing machine which is fabricated incorporates the use of the “QUICK RETURN MECHANISM” for crushing two cans
@@ -56,6 +68,10 @@ cylinder is connected to to the connecting rod through welding.
 3. ASSEMBELY DIAGRAM AND FABRICATION OF MACHINE
 Component drawings and assembled drawing are created with CAD package.Then the components are manufactured and
 fabricated.
+
+[can crushing machine ](https://www.youtube.com/watch?v=PwG1gSSPr_M)
+
+[electrical can crushing machine](https://www.youtube.com/watch?v=B1aQJFModws)
 
 ### 4. REFERENCE
 
