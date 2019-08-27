@@ -12,16 +12,11 @@ Keywords: Cup crusher machine,
 Components, Belt Pulley, Quick return
 mechanism
 
-## This idea is being extracted from can crushing machine by the team as a template for cup crushing machine.
+###  This idea is being extracted from can crushing machine by the team as a template for cup crushing machine.
 
-
-
-
-
-
-
-
-
+### can crushing machine
+       
+![template modhineel pic](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-RS89EvL6zJTCJ8zK1KX7xtY5ypS3DkQ1j7XUOZH-8QyUzRkrhQ)
 
 
  
@@ -72,6 +67,14 @@ fabricated.
 [can crushing machine ](https://www.youtube.com/watch?v=PwG1gSSPr_M)
 
 [electrical can crushing machine](https://www.youtube.com/watch?v=B1aQJFModws)
+
+![automatic crusher model](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrmFG2u0RgRUln3egqff6cigphchnY-ONmLAJzIHAUt9XTH-EQ)
+
+![crusher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDXElI46euaB6n20YkZiiz4FNYuv-vJ_wrZmx7JfaYt_zJlfLH)
+
+![crusher animated model](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxbF4gE9JPq6rJ9i0ACs4klMH5KYvOT7M8TNcExlOQsFLkWPY)
+
+![differents types of crushers ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1hdbC6lkGCFt-pr_IZhfy6XXkwp0Uh1Ohd-glf9HVB2iqYpfYxw)
 
 ### 4. REFERENCE
 
