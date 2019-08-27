@@ -76,13 +76,21 @@ fabricated.
 ### 4. REFERENCE
 
 1. V. Jayakumar –“KINEMATICS OF MACHINERY”(2011)-5th edition-LakshmiPublications, Definition and basic conceptsQuick return mechanism-pp1.42.
+
 2. Vijayaraghavan-“DESIGN OF MACHINE ELEMENTS”(2012)-Anuradha PublicationsQuick return mechanism,pp 5.95 
+
 3. PSG-Design Data Book of Engineers pp.5.16,5.75,7.58-7.70.
+
 4. V. Jayakumar-“DYNAMICS OF MACHINERY”(2016)-10th edition- Lakshmi Publications, Definition and basic conceptsDynamic Force Analysis-pp(2.14-2.31).
+
 5 . Suryakant D. Thakur, Akshay B. Patel, Nitin K. Tilekar, Akash B. Wagh Department OfMechanical Engineering, MET’s Institute of Engineering, Bhujbal Knowledge City, Nashik, Maharashtra, India
+
 6.Vishal N. Kshirsagar, Dr.S.K. Choudhary,Prof.A.P.Ninawe. MTech (pursuing) Mechanical Engineering Department ,KDK College of Engineering Nagpur,Maharashtra, India
+
 7.Shadab Husain, Mohammad Shadab Sheikh 5th semester Mechanical Engineering Student, Anjuman college of Engineering and technology Nagpur, India
+
 8.Singh Pankaj, Surve Qais, Sayed Saif,Sayed Jafar, Shaikh Nadeem B.E. Mechanical,H.J. Theem College of Engineering Boisar, Maharashtra, India
+
 9.Akshay Patel, Akash Wagh, Nitin Tilekar, Suryakant Thakur Department Of Mechanical Engineering, MET’s Institute of Engineering, Bhujbal Knowledge City, Nashik,Maharashtra, India.
 
 INTERNATIONAL JOURNAL OF CURRENT ENGINEERING AND SCIENTIFIC RESEARCH (IJCESR)
