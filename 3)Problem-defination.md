@@ -44,3 +44,7 @@
 |transperent|0|0|0|0|-------|0|0|
 |collection of crushed cups|0|0|0|0| 1|------|1|
 
+### Redefined  Need Statement
+
+Design a user friendly,automatic,portable cup crushing machine required in canteen as the canteen is planning to send its used cups to recycled plant.It should be portable so that the users are free to move with the machine.The machine should indicate once the process of crushing the cups is completedand throw the crushed cups automatically to decreace the volume occupied during transportation.Note that the machine should be of 2 mts in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush two  small size paper cups at a time.The machine should work on electricity and crushed cups must be collected automatically in order to get recycled.
+
