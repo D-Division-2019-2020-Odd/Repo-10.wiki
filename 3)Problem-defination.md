@@ -10,33 +10,19 @@
 |          QUESTIONS SUCH AS                          |     ANSWER      |  OBJECTIVE    |  FUNCTIONS   | CONSTRAINT |
 |-----------------------------------------------------|-----------------|---------------|--------------|------------|
 |1)Cost of the machine                                |      3000     |||  constraint |
-
-|2)Automatic or manual machine                        |    Automatic  |objective | 
-
-|3)Is the machine portable or not                     |     Portable  |    
-
-|4)What's the dimensions of machine                   | 2mts  in length,width and height     |
-
-|5)The machine works on electricity or physically     |   electrically  |
-
-|6)Type of cups to be crushed                         |   Paper cups    |             
-
-|7)Should machine be userfriendly                     |  userfriendly   |
-
-|8)should machine be able to recycle as well          |  only crush     |
-
-|9)should machine be transperent                      |  Transperent    |
-
-|10)how many cups should it crush at a time           |      two        |
-
-|11)size of cups                                      |    small size   |
-
-|12)wether the recycled cups be collected             |       yes       |
-
-|13)should the machine contain indicator to indicate  |       Yes       |
-once the crushing of cups is over
-
-|14)should the crushed cups be thrown automatically   |      yes        |
+|2)Automatic or manual machine                        |    Automatic  |objective||| 
+|3)Is the machine portable or not                     |     Portable  |objective|||    
+|4)What's the dimensions of machine                   | 2mts  in length,width and height|||constraint|
+|5)The machine works on electricity or physically     |   electrically||function||
+|6)Type of cups to be crushed                         |   Paper cups    |||constraint|             
+|7)Should machine be userfriendly                     |  userfriendly   |objective|||
+|8)should machine be able to recycle as well          |  only crush     |||constraint|
+|9)should machine be transperent                      |  Transperent    |objective|||
+|10)how many cups should it crush at a time           |      two        |||constraint|
+|11)size of cups                                      |    small size   |||constraint|
+|12)wether the recycled cups be collected             |       yes       ||function||
+|13)should the machine contain indicator to indicate once the crushing is completed |       Yes       |objective|||
+|14)should the crushed cups be thrown automatically   |      yes        |objective|||
 
 
 
