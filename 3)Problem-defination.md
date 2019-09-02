@@ -31,3 +31,9 @@
 
 
 |   OBSERVATION AND FROM LIT.SURVEY     |           REQUIREMENTS               |
+|---------------------------------------|--------------------------------------|
+|Automatic| programming should be done to the machine so that the machine should collect paper cups  and release crushed cups byitself|
+|portable|should be constructed with dimensions not exceeding 2 mts by length,height and width|
+|user friendly|should  be designed in a simple and easy way so that  use of the machine can be done by anyone|
+|indicator |the machine should contain any kind of indicator so that it indicates once the work done by the machine is completed|
+|
