@@ -7,6 +7,7 @@
 
  4)USERS : Clients as well as others.
 
+
 |          QUESTIONS SUCH AS                          |     ANSWER      |  OBJECTIVE    |  FUNCTIONS   | CONSTRAINT |
 |-----------------------------------------------------|-----------------|---------------|--------------|------------|
 |1)Cost of the machine                                |      3000     |||  constraint |
@@ -27,13 +28,19 @@
 
 
 
-
-
-
 |   OBSERVATION AND FROM LIT.SURVEY     |           REQUIREMENTS               |
 |---------------------------------------|--------------------------------------|
 |Automatic| programming should be done to the machine so that the machine should collect paper cups  and release crushed cups byitself|
 |portable|should be constructed with dimensions not exceeding 2 mts by length,height and width|
 |user friendly|should  be designed in a simple and easy way so that  use of the machine can be done by anyone|
 |indicator |the machine should contain any kind of indicator so that it indicates once the work done by the machine is completed|
-|
+
+|--------|Automatic|portable|userfriendly|indicator|transperent|colletion of crushed cups|Total|
+|--------|---------|--------|------------|---------|-----------|--------------|-----|
+|Automatic|-------|1|0|1|1|1|5|
+|portable|0|-------|0|1|1|1|3|
+|userfriendly|1|1|--------|1|1|1|4|
+|indicator|0|0|0|------|1|1|2|
+|transperent|0|0|0|0|-------|0|0|
+|collection of crushed cups|0|0|0|0| 1|------|1|
+
