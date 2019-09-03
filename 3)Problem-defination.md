@@ -56,7 +56,7 @@
 
 ### Problem defination statement version 1.1
 
-Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should safety from all aspects
+Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should safety from all aspects.
 
 ### 1.2 Identified Constraints
 
@@ -68,7 +68,7 @@ Design a automatic,portable  cup crushing machine required in canteen as the can
 
 ### problem defination statement version 1.2
 
-Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should be safety from all aspects.Note that the machine should be of 1ft,0.5ft and 1.5ft in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush one  small size paper cup and the size of cup should have bottom diameter 5.1cm,top diameter 7.3cm and height 7.7cm
+Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should be safety from all aspects.Note that the machine should be of 1ft,0.5ft and 1.5ft in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush one  small size paper cup and the size of cup should have bottom diameter 5.1cm,top diameter 7.3cm and height 7.7cm.
 
  ### 1.3 Establish functions
    
@@ -78,5 +78,5 @@ Design a automatic,portable  cup crushing machine required in canteen as the can
 4)the crushed cups thrown automatically
 ### problem defination Statement version 1.3
 
-Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should be safety from all aspects. Note that the machine should be of 1ft, 0.5ft and 1.5ft in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush two  small size paper cups at a time.The machine should work on electricity and crushed cups must be collected automatically in order to get recycled.then machine should show completion of crushing in the form of indicator and thrown the crushed cups automatically.
+Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should be safety from all aspects. Note that the machine should be of 1ft, 0.5ft and 1.5ft in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush one  small size paper cup at a time and the size of the cup should have bottom diameter 5.1cm,top diameter 7.3cm and height 7.7cm. The machine should work on electricity and crushed cups must be collected automatically in order to get recycled.then machine should show completion of crushing in the form of indicator and thrown the crushed cups automatically.
 
