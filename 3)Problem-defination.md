@@ -42,7 +42,7 @@
 |-----|----------|
 |1|the machine should work automatic|
 |2|the machine should be portable|
-|3|the machine should be userfriendly|
+|3|the machine should be safety|
 |4|the machine should contain indicator |
 |5| the machine should be transperent|
 |6|collection of crushed cups|
