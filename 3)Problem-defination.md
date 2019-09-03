@@ -13,10 +13,10 @@
 |1)Cost of the machine                                |      3000     |||  constraint |
 |2)Automatic or manual machine                        |    Automatic  |objective||| 
 |3)Is the machine portable or not                     |     Portable  |objective|||    
-|4)What's the dimensions of machine                   | 2ft,0.5ftand1.5ft in length,width and height|||constraint|
+|4)What's the dimensions of machine                   | 1ft,0.5ftand1.5ft in length,width and height|||constraint|
 |5)the machine should be working on electricity or physically     |   electrically||function||
 |6)Type of cups to be crushed                         |   Paper cups    |||constraint|             |7)should machine be able to recycle as well          |  only crush     |||constraint|
-|8)should machine be transperent                      |  Transperent    |objective|||
+|8)should machine be safety                     |  safety   |objective|||
 |9)how many cups should it crush at a time           |      one        |||constraint|
 |10)size of cups                                      |    small size   |||constraint|
 |11)whether the crushed cups be collected             |       yes       ||function||
