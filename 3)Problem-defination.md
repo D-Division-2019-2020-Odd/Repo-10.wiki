@@ -29,9 +29,10 @@
 |   OBSERVATION AND FROM LIT.SURVEY     |           REQUIREMENTS               |
 |---------------------------------------|--------------------------------------|
 |based on the availaibility of the prize in market| the cost of the machine should not exceed more then 3000||
-|should be portable|should be constructed with dimensions not exceeding 2 mts by length,height and width and under certain weight so that its liftable/movable|
-|certainly they are userfriendly|should  be designed in a simple and easy way so that  use of the machine can be done by anyone|
-|presence of indicator |the machine should contain any kind of indicator so that it indicates once the work done by the machine is completed|
+|for people to use in verius places|should be constructed with dimensions not exceeding 1ft,1.5ft and 0.5ft by length,height and width and under certain weight so that its liftable/movable|
+|certainly the Clint like to have safety about machine|should  be designed in a simple and easy way so that  safety of the machine can be done by anyone|
+|people want some instructions 
+about work complition  |the machine should contain any kind of indicator so that it indicates once the work done by the machine is completed|
 
 
 
