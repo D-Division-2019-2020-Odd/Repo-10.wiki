@@ -73,8 +73,9 @@ Design a automatic,portable  cup crushing machine required in canteen as the can
    
 1)the crushed cups should be collected 
 2)the machine should be working on electricity
-
+3)indication after completion of crushing.                        
+4)the crushed cups thrown automatically
 ### problem defination Statement version 1.3
 
-Design a user friendly,automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should show indication after completing crushing of cups and throw the crushed cups automatically to a recycled plant to decreace the volume occupied during transportationNote that the machine should be of 2 mts in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush two  small size paper cups at a time.The machine should work on electricity and crushed cups must be collected automatically in order to get recycled.
+Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should be safety from all aspects. Note that the machine should be of 1ft, 0.5ft and 1.5ft in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush two  small size paper cups at a time.The machine should work on electricity and crushed cups must be collected automatically in order to get recycled.then machine should show completion of crushing in the form of indicator and thrown the crushed cups automatically.
 
