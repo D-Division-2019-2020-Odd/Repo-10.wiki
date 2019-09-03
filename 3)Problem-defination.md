@@ -51,21 +51,18 @@
  ### 1.1 priority wise objectives
 
 1)automatic
-2)portable
-3)userfriendly
-4)indicator
-5)transperent
-6)collection of crushed cups.
+2)safety
+3)portable
 
 ### Problem defination statement version 1.1
 
-Design a user friendly,automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should show indication after completing crushing of cups and throw the crushed cups automatically to a recycled plant to decreace the volume occupied during transportation 
+Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should safety from all aspects
 
 ### 1.2 Identified Constraints
 
 1)Cost of the machine should not exceed  3000 rupees.
 2)only paper cups are to be crushed. 
-3) the dimensions of machine should not exceed 2mts in length,width and height.
+3) the dimensions of machine should not exceed 1ft,0.5ft and 1.5ft in length,width and height.
 4)cups should be crushed  and not to be recycled.
 
 ### problem defination statement version 1.2
