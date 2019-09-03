@@ -17,7 +17,7 @@
 |5)the machine should be working on electricity or physically     |   electrically||function||
 |6)Type of cups to be crushed                         |   Paper cups    |||constraint|             |7)should machine be able to recycle as well          |  only crush     |||constraint|
 |8)should machine be transperent                      |  Transperent    |objective|||
-|9)how many cups should it crush at a time           |      two        |||constraint|
+|9)how many cups should it crush at a time           |      one        |||constraint|
 |10)size of cups                                      |    small size   |||constraint|
 |11)whether the crushed cups be collected             |       yes       ||function||
 |12)should the machine contain indicator to indicate once the crushing is completed | Yes  ||function||
@@ -67,7 +67,7 @@ Design a automatic,portable  cup crushing machine required in canteen as the can
 
 ### problem defination statement version 1.2
 
-Design a user friendly,automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should show indication after completing crushing of cups and throw the crushed cups automatically to a recycled plant to decreace the volume occupied during transportationNote that the machine should be of 2 mts in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush two  small size paper cups at a time.
+Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should be safety from all aspects.Note that the machine should be of 1ft,0.5ft and 1.5ft in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush one  small size paper cup .
 
  ### 1.3 Establish functions
    
