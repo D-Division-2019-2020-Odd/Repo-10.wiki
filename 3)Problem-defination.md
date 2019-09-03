@@ -18,7 +18,7 @@
 |6)Type of cups to be crushed                         |   Paper cups    |||constraint|             |7)should machine be able to recycle as well          |  only crush     |||constraint|
 |8)should machine be safety                     |  safety   |objective|||
 |9)how many cups should it crush at a time           |      one        |||constraint|
-|10)size of cups                                      |    small size   |||constraint|
+|10)size of cups                                      | bottom diameter 5.1cm,top diameter 7.3cm,height 7.7cm      |||constraint|
 |11)whether the crushed cups be collected             |       yes       ||function||
 |12)should the machine contain indicator to indicate once the crushing is completed | Yes  ||function||
 |13)should the crushed cups be thrown automatically   |      yes        ||function||
