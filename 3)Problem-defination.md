@@ -63,11 +63,12 @@ Design a automatic,portable  cup crushing machine required in canteen as the can
 1)Cost of the machine should not exceed  3000 rupees.
 2)only paper cups are to be crushed. 
 3) the dimensions of machine should not exceed 1ft,0.5ft and 1.5ft in length,width and height.
-4)cups should be crushed  and not to be recycled.
+4)the machine should crush only one cup at a time.
+5)the size of the cup should have bottom diameter 5.1cm,top diameter 7.3cm and height 7.7cm.
 
 ### problem defination statement version 1.2
 
-Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should be safety from all aspects.Note that the machine should be of 1ft,0.5ft and 1.5ft in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush one  small size paper cup .
+Design a automatic,portable  cup crushing machine required in canteen as the canteen is planning to send its used cup to recycled plant.It should be portable so that the users are free to move with the machine. the machine should be safety from all aspects.Note that the machine should be of 1ft,0.5ft and 1.5ft in lenght,width and height  and  cost of the machine should not exceed three thousand and should atmost be able to crush one  small size paper cup and the size of cup should have bottom diameter 5.1cm,top diameter 7.3cm and height 7.7cm
 
  ### 1.3 Establish functions
    
