@@ -4,7 +4,10 @@
 
 ### Welcome!!!
 
-### Need statement:cup crushing machine
+### Need statement: A canteen is planning to send its used cups to a recycled plant.The cups need to be crushed as to decrease the volume occupied during transportation.Design a low-cost solution for the same.
+
+
+### INTRODUCTION
 
 At present cup is being crushed manually which employs more time and more man power. This cup crusher can crush the
 cup and an operator is required to handle the machine during the crushing process. It can be used to crush two cups in
@@ -14,16 +17,25 @@ Keywords: Cup crusher machine,
 Components, Belt Pulley, Quick return
 mechanism
 
-###  This idea is being extracted from can crushing machine by the team as a template for cup crushing machine.
+### 1. What kind of information sources are to be searched?
 
-### can crushing machine
+### Youtube videos
+
+
+[can crushing machine ](https://www.youtube.com/watch?v=PwG1gSSPr_M)
+
+[electrical can crushing machine](https://www.youtube.com/watch?v=B1aQJFModws)
+
+
+
+### 2.what are the existing solutions to the problem?
+
+
+###  can crushing machine
        
 ![template modhineel pic](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-RS89EvL6zJTCJ8zK1KX7xtY5ypS3DkQ1j7XUOZH-8QyUzRkrhQ)
 
 
- 
-
-## 1. INTRODUCTION
 The Can crushing machine which is fabricated incorporates the use of the “QUICK RETURN MECHANISM” for crushing two cans
 simultaneously in one stroke, i.e.; one can is crushed during the forward stroke of the piston and the other can is crushed during the return stroke of the piston. This mechanism is most commonly used in shaping machines and slotted machines. The quick return mechanism is an inversion of the slider crank which converts rotary motion into reciprocating motion. All parameters related to the design aspects were considered and calculated as per requirements.
 As the use of motor was avoided, designcalculations were done for manually appliedload.Various stress factors were also considered and suitable tolerances and factor of safety was accordingly employed to reduce chances of failure and increase the life and durability of the machine. Care was also taken to ensure minimum or negligible slipping of the belt to achieve maximum efficiency.The objective of this project is to designand fabricate the can crusher which incorporates
@@ -66,9 +78,6 @@ cylinder is connected to to the connecting rod through welding.
 Component drawings and assembled drawing are created with CAD package.Then the components are manufactured and
 fabricated.
 
-[can crushing machine ](https://www.youtube.com/watch?v=PwG1gSSPr_M)
-
-[electrical can crushing machine](https://www.youtube.com/watch?v=B1aQJFModws)
 ![automatic crusher model](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrmFG2u0RgRUln3egqff6cigphchnY-ONmLAJzIHAUt9XTH-EQ)
 
 ![crusher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDXElI46euaB6n20YkZiiz4FNYuv-vJ_wrZmx7JfaYt_zJlfLH)
