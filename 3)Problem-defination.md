@@ -13,17 +13,15 @@
 |1)Cost of the machine                                |      3000     |||  constraint |
 |2)Automatic or manual machine                        |    Automatic  |objective||| 
 |3)Is the machine portable or not                     |     Portable  |objective|||    
-|4)What's the dimensions of machine                   | 2mts  in length,width and height|||constraint|
+|4)What's the dimensions of machine                   | 2ft,0.5ftand1.5ft in length,width and height|||constraint|
 |5)the machine should be working on electricity or physically     |   electrically||function||
-|6)Type of cups to be crushed                         |   Paper cups    |||constraint|             
-|7)Should machine be userfriendly                     |  userfriendly   |objective|||
-|8)should machine be able to recycle as well          |  only crush     |||constraint|
-|9)should machine be transperent                      |  Transperent    |objective|||
-|10)how many cups should it crush at a time           |      two        |||constraint|
-|11)size of cups                                      |    small size   |||constraint|
-|12)wether the crushed cups be collected             |       yes       ||function||
-|13)should the machine contain indicator to indicate once the crushing is completed | Yes  |objective|||
-|14)should the crushed cups be thrown automatically   |      yes        |objective|||
+|6)Type of cups to be crushed                         |   Paper cups    |||constraint|             |7)should machine be able to recycle as well          |  only crush     |||constraint|
+|8)should machine be transperent                      |  Transperent    |objective|||
+|9)how many cups should it crush at a time           |      two        |||constraint|
+|10)size of cups                                      |    small size   |||constraint|
+|11)whether the crushed cups be collected             |       yes       ||function||
+|12)should the machine contain indicator to indicate once the crushing is completed | Yes  ||function||
+|13)should the crushed cups be thrown automatically   |      yes        ||function||
 
 
 
@@ -43,18 +41,12 @@
 |1|the machine should work automatic|
 |2|the machine should be portable|
 |3|the machine should be safety|
-|4|the machine should contain indicator |
-|5| the machine should be transperent|
-|6|collection of crushed cups|
 
-|Objectives|Automatic|portable|userfriendly|indicator|transperent|colletion of crushed cups|Total|
-|--------|---------|--------|------------|---------|-----------|--------------|-----|
-|Automatic|-------|1|0|1|1|1|5|
-|portable|0|-------|0|1|1|1|3|
-|userfriendly|1|1|--------|1|1|1|4|
-|indicator|0|0|0|------|1|1|2|
-|transperent|0|0|0|0|-------|0|0|
-|collection of crushed cups|0|0|0|0| 1|------|1|
+|Objectives|Automatic|portable|safety|Total|
+|--------|---------|--------|------------|---------|
+|Automatic|-------|1|1|2|
+|portable|0|-------|0|0|
+|Safety|0|1|--------|1|
 
  ### 1.1 priority wise objectives
 
