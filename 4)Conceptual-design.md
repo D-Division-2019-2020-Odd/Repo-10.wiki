@@ -16,7 +16,7 @@ ____
 
 
 
-### FUNCTIONS OF THE SYSTEM
+###  LIST OF FUNCTIONS OF THE SYSTEM
 
 |SL no|Functions|
 |----|----|
@@ -26,5 +26,5 @@ ____
 |4| rotation of pulley so that crushed cup fall in store box|
 |5|falling of crushed cup in store box|
 |6|Storing the crushed cups|
-|7|Indicating after the complition process|
+|7|Indicating after the complition of process|
 
