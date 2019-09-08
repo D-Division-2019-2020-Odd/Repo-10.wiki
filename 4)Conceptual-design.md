@@ -12,3 +12,14 @@ PROBLEM DEFINED NEED STATEMENT:Design a automatic,portable cup crushing machine 
 ### BLACK BOX REPRESENTATION OF THE MODEL
 
 
+
+
+
+
+
+
+
+
+
+
+### FUNCTIONS OF SYSTEM
