@@ -11,7 +11,6 @@ PROBLEM DEFINED NEED STATEMENT:Design a automatic,portable cup crushing machine 
 
 ### BLACK BOX REPRESENTATION OF THE MODEL
 
-____
 
 
 
@@ -28,3 +27,5 @@ ____
 |6|Storing the crushed cups|
 |7|Indicating after the complition of process|
 
+
+### FUNCTION TREE
