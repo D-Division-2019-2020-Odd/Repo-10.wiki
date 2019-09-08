@@ -6,7 +6,9 @@ PROBLEM DEFINED NEED STATEMENT:Design a automatic,portable cup crushing machine 
 |----|----|
 |1.Electric energy|1.Sound energy|
 |2.Paper cup|2.Crushed cup|
-| |3.Indicator for completing process|
+|3.code for crushing |3.Indicator for completing process|
 
 
 ### BLACK BOX REPRESENTATION OF THE MODEL
+
+
