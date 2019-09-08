@@ -11,7 +11,7 @@ PROBLEM DEFINED NEED STATEMENT:Design a automatic,portable cup crushing machine 
 
 ### BLACK BOX REPRESENTATION OF THE MODEL
 
-
+____
 
 
 
@@ -20,11 +20,11 @@ PROBLEM DEFINED NEED STATEMENT:Design a automatic,portable cup crushing machine 
 
 |SL no|Functions|
 |----|----|
-|1|rotating pulley|
-|2|rotating cup with pulley|
-|3|slowly crushing cup|
-|4| Crushing cup|
-|5|cup fall in store box|
-|6|Storing the crushed cup|
-|7|Indicating after compliting process|
-|8|
+|1|rotation of pulley |
+|2|addition of cups to be crushed into the holder attached to pulley|
+|3| crushing of cup|
+|4| rotation of pulley so that crushed cup fall in store box|
+|5|falling of crushed cup in store box|
+|6|Storing the crushed cups|
+|7|Indicating after the complition process|
+
