@@ -16,10 +16,3 @@ PROBLEM DEFINED NEED STATEMENT:Design a automatic,portable cup crushing machine 
 
 
 
-
-
-
-
-
-
-### FUNCTIONS OF SYSTEM
