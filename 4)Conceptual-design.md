@@ -17,11 +17,14 @@ PROBLEM DEFINED NEED STATEMENT:Design a automatic,portable cup crushing machine 
 
 
 ### FUNCTIONS OF THE SYSTEM
-1)rotating pulley
-2)rotating cup with pulley
-3)slowly crushing cup
-4) Crushing cup
-5)cup fall in store box
-6)Storing the crushed cup
-7)Indicating after compliting process
-8)
+
+|SL no|Functions|
+|----|----|
+|1|rotating pulley|
+|2|rotating cup with pulley|
+|3|slowly crushing cup|
+|4| Crushing cup|
+|5|cup fall in store box|
+|6|Storing the crushed cup|
+|7|Indicating after compliting process|
+|8|
