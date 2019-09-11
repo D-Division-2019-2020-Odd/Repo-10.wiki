@@ -34,7 +34,7 @@ Design a automatic,portable cup crushing machine required in canteen as the cant
 
 ### GLASS BOX PRESENTATION
 
-https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/glass%20box.png
+
 
 
 
