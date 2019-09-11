@@ -28,7 +28,7 @@ PROBLEM DEFINED NEED STATEMENT:Design a automatic,portable cup crushing machine 
 
 ### FUNCTION TREE
 
-![FUNCTION TREE](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/function%20tree.png)
+
 
 
 ### MORPHOLOGICAL CHART
