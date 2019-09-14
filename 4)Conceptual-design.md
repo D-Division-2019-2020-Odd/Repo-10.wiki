@@ -48,7 +48,7 @@ Design a automatic,portable cup crushing machine required in canteen as the cant
 ### DESIGN 1
    ![DESIGN1](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG_20190914_152448.jpg)
 ### DESIGN 2
-
+  ![DESIGN2](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG_20190914_163606.jpg)
 ### DESIGN 3
 ![DESIGN3](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG-20190914-WA0008.jpeg)
 ### DESIGN 4
