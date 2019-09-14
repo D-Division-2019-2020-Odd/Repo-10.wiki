@@ -46,7 +46,7 @@ Design a automatic,portable cup crushing machine required in canteen as the cant
 |3.Indicator|beep|LED light|display|buzzer|
 
 ### DESIGN 1
-
+   ![DESIGN1](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG_20190914_152448.jpg)
 ### DESIGN 2
 
 ### DESIGN 3
