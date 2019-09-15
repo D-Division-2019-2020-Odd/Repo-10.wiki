@@ -41,9 +41,9 @@ Design a automatic,portable cup crushing machine required in canteen as the cant
 ### MORPHOLOGICAL CHART
 |Function|Mean1|Mean2|Mean3|Mean4|
 |---|---|---|---|---|
-|1.sence cup|IR sensor|switch|manual|light sensor|
+|1.sense cup|IR sensor|switch|manual|light sensor|
 |2.accept cup|cylinder|rectangular|conical|slider|
-|3.hold cup|manually|arc|plastic holder||
+|3.hold cup|manually|arc|plastic holder|circular carved fibre sheet |
 |4.For crushing cups|round rollers|circular sharp blades|square flat wooden piece | piston|
 |5.For storing crushed cups|Normal plastic box |cardboard box|Low density polymer box|Aluminium box|
 |6.Indicator|beep|LED light|display|buzzer|
