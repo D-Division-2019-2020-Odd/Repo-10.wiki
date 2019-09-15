@@ -13,7 +13,7 @@ Design a automatic,portable cup crushing machine required in canteen as the cant
 
 ### BLACK BOX REPRESENTATION OF THE MODEL
 
-
+![BLACKBOX MODEl](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/black%20box%20model%202.png)
 
 
 
