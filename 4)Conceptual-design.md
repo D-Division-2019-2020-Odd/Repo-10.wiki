@@ -13,7 +13,7 @@ Design a automatic,portable cup crushing machine required in canteen as the cant
 
 ### BLACK BOX REPRESENTATION OF THE MODEL
 
-![Blackbox](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/black%20box%20model%202.png)
+
 
 
 
@@ -30,11 +30,11 @@ Design a automatic,portable cup crushing machine required in canteen as the cant
 
 ### FUNCTION TREE
 
-![Function Tree](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/function%20tree.png)
+
 
 ### GLASS BOX PRESENTATION
 
-![Glass Box](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/glass%20box.png)
+
 
 
 
