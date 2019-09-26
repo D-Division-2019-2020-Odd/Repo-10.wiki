@@ -29,15 +29,15 @@
 ||Portable|4|
 ||---|---|---|
 |2|Automatic|8|
-|--|Saftey|6|
-|--|Portable|4|
-|--|--|--|--|
+||Saftey|6|
+||Portable|4|
+||--|--|--|
 |3|Automatic|8|
-|--|Saftey|6|
-|--|Portable|4|
-|--|--|--|--|
+||Saftey|6|
+||Portable|4|
+||--|--|--|
 |4|Automatic|8|
-|--|Saftey|6|
-|--|Portable|4|
+||Saftey|6|
+||Portable|4|
 
 
