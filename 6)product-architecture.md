@@ -5,8 +5,8 @@
 ![functionality tree](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/function%20tree%20cluster.png)
 
 
-### 2.IDENTIFIED SUBSYSTEMS
-|sl no|subsystems| of process
+### 2.IDENTIFIED LIST OF SUBSYSTEMS
+|sl no|subsystem name|
 |----|----|
 |1.|addition of cups|
 |2.|Crushing of cups|
@@ -27,9 +27,12 @@ Indication details,
 
 ADDITION OF CUPS
 
-
-
-
+|Interactions|Crushing|storing|Indication|
+|----|-----|-----|-----|
+|Energy interaction|Yes|No|Yes|
+|Data interaction|yes|No|Yes|
+|material interactions|Yes|Yes|No|
+|spatial interaction|Yes|Yes|No|
 
 
 
@@ -37,6 +40,12 @@ ADDITION OF CUPS
 
 CRUSHING OF CUPS
 
+|Interactions|Addition|Storing|Indication|
+|----|-----|-----|-----|
+|Energy interaction|Yes|Yes|No|
+|Data interaction|No|Yes|No|
+|material interactions|Yes|Yes|No|
+|spatial interaction|Yes|Yes|No|
 
 
 
@@ -48,6 +57,12 @@ CRUSHING OF CUPS
 
 STORING OF CUPS
 
+|Interactions|Addition|Crushing|Indication|
+|----|-----|-----|-----|
+|Energy interaction|Yes|Yes|No|
+|Data interaction|No|No|Yes|
+|material interactions|Yes|Yes|No|
+|spatial interaction|Yes|Yes|No|
 
 
 
@@ -57,4 +72,12 @@ STORING OF CUPS
 
 
 
-DETECTION AND INDICATION 
+ INDICATION 
+
+
+|Interactions|addition|crushing|Storing|
+|----|-----|-----|-----|
+|Energy interaction|Yes|Yes|No|
+|Data interaction|Yes|No|No|
+|material interactions|No|No|Yes|
+|spatial interaction|No|No|No|
