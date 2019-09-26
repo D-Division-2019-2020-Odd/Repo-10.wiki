@@ -14,10 +14,10 @@
 ### 1.PUGH CHART
 |Objectives|weightage|Design 1|Design 2|Design 3|Design 4|
 |---|---|---|---|---|---|
-|Automatic|8|
-|Saftey|6|
-|Portable|4|
-|+ Score|
-|- Score|
-|Total|
+|Automatic|8|0|0|Datum|0|
+|Saftey|6|+|+|Datum|0|
+|Portable|4|+|0|Datum|+|
+|+ Score|10|6|0|4|
+|- Score|0|0|0|0|
+|Total|10|6|0|4|
 
