@@ -21,3 +21,9 @@
 |- Score|--|0|0|0|0|
 |Total|--|10|6|0|4|
 
+### JUSTIFICATIONS:
+|Design no|Objectives|Score given|Justification|
+|---|---|---|---|
+|1|Automatic|8|
+|--|Saftey|6|
+|--|Portable|4|
