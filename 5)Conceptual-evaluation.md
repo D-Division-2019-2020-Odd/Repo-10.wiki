@@ -17,4 +17,7 @@
 |Automatic|8|
 |Saftey|6|
 |Portable|4|
+|+ Score|
+|- Score|
+|Total|
 
