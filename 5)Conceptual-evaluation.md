@@ -24,9 +24,9 @@
 ### JUSTIFICATIONS:
 |Design no|Objectives|Score given|Justification|
 |---|---|---|---|
-|1|Automatic|8|
-||Saftey|6|
-||Portable|4|
+|1|Automatic|8|It is automatic crushing machine as same as other designs|
+||Saftey|6|It is closed machine so it is more Saftey one|
+||Portable|4|It can be portable easyly|
 ||---|---|---|
 |2|Automatic|8|
 ||Saftey|6|
