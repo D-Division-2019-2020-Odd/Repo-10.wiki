@@ -16,21 +16,21 @@
 |---|---|---|---|---|---|
 |Automatic|8|0|0|Datum|-|
 |Saftey|6|+|+|Datum|-|
-|Portable|4|+|0|Datum|+|
-|+ Score|--|10|6|0|4|
-|- Score|--|0|0|0|14|
-|Total|--|10|6|0|-10|
+|Portable|4|0|-|Datum|+|
+|+ Score|--|6|6|0|4|
+|- Score|--|0|4|0|14|
+|Total|--|6|2|0|-10|
 
 ### JUSTIFICATIONS:
 |Design no|Objectives|Score given|Justification|
 |---|---|---|---|
 |1|Automatic|0|It is automatic crushing machine as same as other design|
 ||Saftey|+|It is closed machine so it is more Saftey one|
-||Portable|+|It can be portable easyly|
+||Portable|0|It  has little bit big structure |
 ||---|---|---|
 |2|Automatic|0|It is automatic as same as datum|
 ||Saftey|+|It has covering and closed so it is more Saftey|
-||Portable|0|It is heavy so it is not more portable|
+||Portable|-|It is heavy so it is not  portable|
 ||--|--|--|
 |3|Automatic||
 ||Saftey||
