@@ -42,4 +42,3 @@
 ||Saftey|-|It has open structure so it is not Saftey|
 ||Portable|+|It is small & lightweight so it is portable|
 
-
