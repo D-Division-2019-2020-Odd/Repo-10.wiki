@@ -24,20 +24,20 @@
 ### JUSTIFICATIONS:
 |Design no|Objectives|Score given|Justification|
 |---|---|---|---|
-|1|Automatic|8|It is automatic crushing machine as same as other designs|
-||Saftey|6|It is closed machine so it is more Saftey one|
-||Portable|4|It can be portable easyly|
+|1|Automatic|0|It is automatic crushing machine as same as other design|
+||Saftey|+|It is closed machine so it is more Saftey one|
+||Portable|+|It can be portable easyly|
 ||---|---|---|
-|2|Automatic|8|
-||Saftey|6|
-||Portable|4|
+|2|Automatic|0|It is automatic as same as datum|
+||Saftey|+|It has covering and closed so it is more Saftey|
+||Portable|0|It is heavy so it is not more portable|
 ||--|--|--|
-|3|Automatic|8|
-||Saftey|6|
-||Portable|4|
+|3|Automatic||
+||Saftey||
+||Portable||
 ||--|--|--|
-|4|Automatic|8|
-||Saftey|6|
-||Portable|4|
+|4|Automatic|0|
+||Saftey|0|
+||Portable|+|
 
 
