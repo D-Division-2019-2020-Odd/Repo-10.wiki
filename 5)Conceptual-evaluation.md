@@ -21,6 +21,8 @@
 |- Score|--|0|4|0|14|
 |Total|--|6|2|0|-10|
 
+### CONCEPT SELECTED: DESIGN 1
+
 ### JUSTIFICATIONS:
 |Design no|Objectives|Score given|Justification|
 |---|---|---|---|
