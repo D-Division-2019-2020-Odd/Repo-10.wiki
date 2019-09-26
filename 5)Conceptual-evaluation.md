@@ -25,19 +25,19 @@
 |Design no|Objectives|Score given|Justification|
 |---|---|---|---|
 |1|Automatic|8|
+||Saftey|6|
+||Portable|4|
+||---|---|---|
+|2|Automatic|8|
 |--|Saftey|6|
 |--|Portable|4|
-|--|---|---|---|
-|2|Automatic|
-|--|Saftey|
-|--|Portable|
 |--|--|--|--|
-|3|Automatic|
-|--|Saftey|
-|--|Portable|
+|3|Automatic|8|
+|--|Saftey|6|
+|--|Portable|4|
 |--|--|--|--|
-|4|Automatic|
-|--|Saftey|
-|--|Portable|
+|4|Automatic|8|
+|--|Saftey|6|
+|--|Portable|4|
 
 
