@@ -1,7 +1,9 @@
 ### IDENTIFIED OBJECTIVES
-1.Automatic
-2.Saftey
-3.Portable
+|sl no.|objectives|
+|------|----------|
+|1.|Automatic|
+|2.|Saftey|
+|3.|Portable|
 ### ASSIGN WEIGHTAGE FOR THE STATED OBJECTIVES
 |objectives|Weightage|
 |----|----|
