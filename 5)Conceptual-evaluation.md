@@ -17,7 +17,7 @@
 |Automatic|8|0|0|Datum|0|
 |Saftey|6|+|+|Datum|0|
 |Portable|4|+|0|Datum|+|
-|+ Score|10|6|0|4|
-|- Score|0|0|0|0|
-|Total|10|6|0|4|
+|+ Score|--|10|6|0|4|
+|- Score|--|0|0|0|0|
+|Total|--|10|6|0|4|
 
