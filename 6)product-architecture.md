@@ -6,12 +6,12 @@
 
 
 ### 2.IDENTIFIED SUBSYSTEMS
-|sl no|subsystems|
+|sl no|subsystems| of process
 |----|----|
 |1.|addition of cups|
 |2.|Crushing of cups|
 |3.|storing of cups|
-|4.|detection and indication |
+|4.|indication of process completion |
 
 ### 3.SYSTEM INTERACTION DETAILS TABLE (FOR ALL THE SUBSYSTEMS)
 Indication details,
@@ -25,6 +25,17 @@ Indication details,
 4.Special interaction: these are the physical connection between one subsystem to another
 
 
+ADDITION OF CUPS
+
+
+
+
+
+
+
+
+
+CRUSHING OF CUPS
 
 
 
@@ -35,3 +46,15 @@ Indication details,
 
 
 
+STORING OF CUPS
+
+
+
+
+
+
+
+
+
+
+DETECTION AND INDICATION 
