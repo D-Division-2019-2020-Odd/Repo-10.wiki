@@ -22,23 +22,23 @@
 |Total|--|6|2|0|-10|
 
 ### CONCEPT SELECTED: DESIGN 1
-
+![selected design ](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG_20190927_193511.jpg)
 ### JUSTIFICATIONS:
 |Design no|Objectives|Score given|Justification|
 |---|---|---|---|
-|1|Automatic|0|It is automatic crushing machine as same as other design|
-||Saftey|+|It is closed machine so it is more Saftey one|
-||Portable|0|It  has little bit big structure |
+|1|Automatic|0|It is automatic crushing machine as same as datum|
+||Saftey|+|It is closed machine so it is more Safer one|
+||Portable|0|It  has little bit big heavier but portable |
 ||---|---|---|
 |2|Automatic|0|It is automatic as same as datum|
-||Saftey|+|It has covering and closed so it is more Saftey|
-||Portable|-|It is heavy so it is not  portable|
+||Saftey|+|It has covering and closed so it is more Safer|
+||Portable|-|It is not  portable|
 ||--|--|--|
 |3|Automatic||
 ||Saftey||
 ||Portable||
 ||--|--|--|
-|4|Automatic|-|It is partially automatic so it is not suitable|
-||Saftey|-|It has open structure so it is not Saftey|
+|4|Automatic|-|It is not automatic so it is not suitable|
+||Saftey|-|It has open structure so it is not Safe enough|
 ||Portable|+|It is small & lightweight so it is portable|
 
