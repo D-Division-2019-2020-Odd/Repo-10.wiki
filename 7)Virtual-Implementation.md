@@ -1,0 +1,86 @@
+## SUBSYSTEM 1:ADDITION OF CUPS
+
+### 3D MODEL
+
+
+
+
+
+
+### BILL OF MATERIALS(BOM)
+
+
+
+
+
+### ELECTRONIC CIRCUIT DIAGRAM
+
+
+
+
+
+
+### STATEFLOW
+
+
+
+
+## SUBSYSTEM 2:CRUSHING OF CUPS
+
+
+### 3D MODEL
+
+
+
+
+
+
+### BILL OF MATERIALS(BOM)
+
+
+
+
+
+### ELECTRONIC CIRCUIT DIAGRAM
+
+
+
+
+
+
+### STATEFLOW
+
+
+
+## SUBSYSTEM 3:STORING OF CUPS
+
+
+
+### 3D MODEL
+
+
+
+
+
+
+### BILL OF MATERIALS(BOM)
+
+
+
+
+
+### ELECTRONIC CIRCUIT DIAGRAM
+
+
+
+
+
+
+### STATEFLOW
+
+
+
+
+
+
+
