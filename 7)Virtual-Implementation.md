@@ -87,7 +87,7 @@
 
 ### 3D MODEL
 
-
+[3D model of entire cup crushing machine system](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/virtual%20integration.iam)
 
 
 
