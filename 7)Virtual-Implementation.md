@@ -58,7 +58,7 @@
 
 ### 3D MODEL
 
-
+[3D Model for subsystem storing of cups](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/storebox2.ipt)
 
 
 
