@@ -18,7 +18,7 @@
 ![electronic circuit diagram](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/circuit1.jpg)
 
 
-
+![Stateflow for subsystem1](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/Screenshot%20(52).png)
 
 ### STATEFLOW![states](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/servoled%20stateflow.png)
 
