@@ -30,7 +30,7 @@
 
 ### 3D MODEL
 
-
+[3D model for subsystem crushing of cups](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/crushing%20of%20cups.iam)
 
 
 
