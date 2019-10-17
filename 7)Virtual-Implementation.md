@@ -101,7 +101,7 @@
 ### ELECTRONIC CIRCUIT DIAGRAM
 
 
-
+![circuit diagram](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/circuit3.jpg)
 
 
 
