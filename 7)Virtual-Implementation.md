@@ -69,11 +69,6 @@
 
 
 
-### ELECTRONIC CIRCUIT DIAGRAM
-
-
-
-
 
 
 ### STATEFLOW
