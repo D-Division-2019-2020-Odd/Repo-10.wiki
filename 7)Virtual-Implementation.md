@@ -37,7 +37,7 @@
 
 ### BILL OF MATERIALS(BOM)
 
-
+[BOM for subsystem2](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/crushing%20of%20cups.docx)
 
 
 
