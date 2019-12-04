@@ -49,13 +49,24 @@ reduces the size of the cans and hence space isused less and also since the mech
 
 ![crusher animated model](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgxbF4gE9JPq6rJ9i0ACs4klMH5KYvOT7M8TNcExlOQsFLkWPY)
     
-HAVE YOU GONE THROUGH DIY PROJECTS? 
+ 4) ### HAVE YOU GONE THROUGH DIY PROJECTS? 
 
-1) ![pneumatic crusher](https://gizmoplans.com/wp-content/uploads/Preston-Senior-Pics-farm-145_0-500x375.jpg)
+1)pneumatic crusher
 
 
 
-what all components and subcomponets do you feel are needed for your project?list out each component with details you have found out.###   
+
+
+
+
+
+
+
+![pneumatic crusher](https://gizmoplans.com/wp-content/uploads/Preston-Senior-Pics-farm-145_0-500x375.jpg)
+
+
+
+### 5) what all components and subcomponets do you feel are needed for your project?list out each component with details you have found out.   
 
 | SI No. | Components used | Mechanism | links |
 |--------|-----------------|------------|-------|
@@ -70,7 +81,7 @@ what all components and subcomponets do you feel are needed for your project?lis
 
 
 
- PUBLICATIONS### 
+ ### PUBLICATIONS 
 1. V. Jayakumar –“KINEMATICS OF MACHINERY”(2011)-5th edition-LakshmiPublications, Definition and basic conceptsQuick return mechanism-pp1.42.
 
 2. Vijayaraghavan-“DESIGN OF MACHINE ELEMENTS”(2012)-Anuradha PublicationsQuick return mechanism,pp 5.95 
