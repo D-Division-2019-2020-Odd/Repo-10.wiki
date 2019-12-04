@@ -3,7 +3,6 @@
 ### 3D MODEL
 
 
-[3d model for addition of cup subsystem](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/cup%20addition%20portion.iam)
 
 
 
@@ -29,8 +28,6 @@
 
 
 ### 3D MODEL
-
-[3D model for subsystem crushing of cups](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/crushing%20of%20cups.iam)
 
 
 
@@ -60,7 +57,7 @@
 
 ### 3D MODEL
 
-[3D Model for subsystem storing of cups](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/storebox2.ipt)
+
 
 
 
@@ -79,7 +76,6 @@
 
 ### 3D MODEL
 
-[3D model of entire cup crushing machine system](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/virtual%20integration.iam)
 
 
 
