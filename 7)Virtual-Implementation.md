@@ -2,13 +2,13 @@
 
 ### 3D MODEL
 
-
+![addition portion](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/AP.PNG)
 
 
 
 ### BILL OF MATERIALS(BOM)
 
-[BOM of subsystem1](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/addition%20of%20cups.docx)
+
 
 
 
@@ -34,7 +34,7 @@
 
 ### BILL OF MATERIALS(BOM)
 
-[BOM for subsystem2](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/crushing%20of%20cups.docx)
+
 
 
 
@@ -65,7 +65,6 @@
 ### BILL OF MATERIALS(BOM)
 
 
-[BOM for subsystem3](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/storing%20of%20cups.docx)
 
 
 
@@ -81,8 +80,6 @@
 
 
 ### BILL OF MATERIALS(BOM)
-
-[BOM for entire system](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/bill%20of%20materials%20final%20chart.docx)
 
 
 
