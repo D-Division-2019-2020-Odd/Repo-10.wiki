@@ -17,8 +17,9 @@
 ![electronic circuit diagram](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/circuit1.jpg)
 
 
+### STATEFLOW
 
-
+![stateflow](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/changes.PNG)
 ### STATEFLOW![states](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/servoled%20stateflow.png)
 
 
@@ -58,7 +59,7 @@
 ### 3D MODEL
 
 ![storing subsystem](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/SP.PNG)
-
+ 
 
 
 
