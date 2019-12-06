@@ -81,7 +81,7 @@
 
 ### BILL OF MATERIALS(BOM)
 
-
+![fbom1](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/fbom1.PNG)
 
 ### ELECTRONIC CIRCUIT DIAGRAM
 
