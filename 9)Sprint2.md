@@ -1,0 +1,21 @@
+# SPRINT 2 BUILDING PHASE
+
+### a. Sub system name
+
+Crushing of cups
+
+### b. Fabrication plan
+
+carved wooden rollers with edges for ensuring crushing in mounted on jhonson motors which is attached to Aluminium "C" channel
+
+### c.Interaction aspect details
+
+### d.Built subsytem image
+
+# Sprint1 TESTING PHASE.
+
+## FUNCTIONALITY TEST REPORT
+
+|Functions|Planned inputs| Test procedure|Expected output|Pass/Fail|
+|------|------|------|-------|-----|
+|jhonson motors| make jhonson motor rotate |Using simuling stateflow|Expected jhonson motors to rotate(one motor in clockwise and other in anti-clockwise direction| Pass |
