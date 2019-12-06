@@ -12,7 +12,7 @@ carved wooden rollers with edges for ensuring crushing in mounted on jhonson mot
 
 ### d.Built subsytem image
 
-# Sprint1 TESTING PHASE.
+# Sprint2 TESTING PHASE.
 
 ## FUNCTIONALITY TEST REPORT
 
