@@ -19,4 +19,4 @@ Acrylic sheet bent and structured in the required manner for adding cups with fo
 |Functions|Planned inputs| Test procedure|Expected output|Pass/Fail|
 |------|------|------|-------|-----|
 |Bluetooth|Scan device and make servo rotate|Using simuling stateflow|If data==1,servo rotates from 0 to 180| Pass |
-|servo| make servo rotate 0 to 180 |Using simuling stateflow|If expected servo to rotate 180| Pass |
+|servo| make servo rotate 0 to 180 |Using simuling stateflow|Expected servo to rotate 180| Pass |
