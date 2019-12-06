@@ -1,23 +1,21 @@
-SPRINT 1 BUILDING PHASE
+# SPRINT 1 BUILDING PHASE
 
-a. Sub system name
+### a. Sub system name
 
 Addition of cups
 
-b. Fabrication plan
+### b. Fabrication plan
 
 Acrylic sheet bent and structured in the required manner for adding cups with foam sheet rectangular strip which is to be attached to "servo sg-90" to act as a barrier for the cups entering into the next subsystem.
 
-c.Interaction aspect details
+### c.Interaction aspect details
 
-d.Program
+### d.Built subsytem image
 
-e.Built subsytem image
+# Sprint1 TESTING PHASE.
 
-Sprint1 testing phase.
+## FUNCTIONALITY TEST REPORT
 
-FUNCTIONALITY TEST REPORT
-
-|Functions|Planned inputs|Test procedure|Expected output|Pass/Fail|
+|### Functions|###Planned inputs|### Test procedure|### Expected output|### Pass/Fail|
 |Bluetooth|Scan device and make servo rotate|Using simuling stateflow|If data==1,servo rotates from 0 to 180| Pass |
 |servo| make servo rotate 0 to 180 |Using simuling stateflow|If expected servo to rotate 180| Pass |
