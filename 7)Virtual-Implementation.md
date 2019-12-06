@@ -8,7 +8,7 @@
 
 ### BILL OF MATERIALS(BOM)
 
-
+![ABOM](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/abom.PNG)
 
 
 
@@ -35,7 +35,7 @@
 ### BILL OF MATERIALS(BOM)
 
 
-![abom](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/abom.PNG)
+
 
 
 ### ELECTRONIC CIRCUIT DIAGRAM
