@@ -1,0 +1,4 @@
+The prototype prepared by us according to our need statement is a "CUP CRUSHING MACHINE" with two jhonson motors(for crushing) and a servo motor(for adding cups for crushing).The programing of it is done in such a way that only when cups are added that is when servo rotates then only the crushers will start crushing.An MIT inventor app is created for recieving user input for machine to "ON" and "OFF"as this prototype works on Bluetooth.we choose rollers for crushing as working and usage of this model will be user friendly as required.four different models were among which this model of crushing is
+implemented as it gives us good crushing efficiency and usage of it is also very user friendly.
+
+FUTURE SCOPE: According to our testing this machine can work for longer duration of time , which can reduces human effort in crushing cups and then recycling. 
