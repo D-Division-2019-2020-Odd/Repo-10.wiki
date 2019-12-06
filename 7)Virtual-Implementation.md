@@ -34,7 +34,7 @@
 
 ### BILL OF MATERIALS(BOM)
 
-
+![cbom1](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/cbom1.PNG)
 
 
 
@@ -62,7 +62,7 @@
 
 
 
-### BILL OF MATERIALS(BOM)
+
 
 
 
