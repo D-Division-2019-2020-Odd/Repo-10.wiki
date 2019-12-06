@@ -29,7 +29,7 @@
 
 ### 3D MODEL
 
-
+![crushing portion](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/cp.PNG)
 
 
 ### BILL OF MATERIALS(BOM)
