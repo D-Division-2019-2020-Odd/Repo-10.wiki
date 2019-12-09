@@ -14,6 +14,8 @@ Acrylic sheet bent and structured in the required manner for adding cups with fo
  
 Data Interaction : data is sent by user and is recieved by bluetooth module with the help of microcontroller.
 
+Special Interaction : The addition portion is being connected to the crushing portion using l clamps, nuts, bolts. 
+
 ### d.Built subsytem image
 
 # Sprint1 TESTING PHASE.
