@@ -13,7 +13,7 @@ foam sheet linkages forming  rectangular drawer  which is attached to small alum
 
 Special Interaction :  subsystem 3 is connected to subsystem 2 using l clamps, nuts. 
 ### d.Built subsytem image
-
+![store box](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG_20191209_221321.jpg)
 # Sprint3 TESTING PHASE.
 
 No testing in this subsystem.
