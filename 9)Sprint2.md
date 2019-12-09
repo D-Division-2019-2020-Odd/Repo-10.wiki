@@ -12,7 +12,7 @@ carved wooden rollers with edges for ensuring crushing in mounted on jhonson mot
 
 Energy Interaction: power is supplied which makes jhonson motor rotate.
 
-material Interaction: cup undergoes crushing due to interaction between rollers connected to jhonson motors and cup .
+Material Interaction: cup undergoes crushing due to interaction between rollers connected to jhonson motors and cup .
 
 ### d.Built subsytem image
 
