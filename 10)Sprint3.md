@@ -2,7 +2,7 @@
 
 ### a. Sub system name
 
-SToring of cups
+Storing of cups
 
 ### b. Fabrication plan
 
