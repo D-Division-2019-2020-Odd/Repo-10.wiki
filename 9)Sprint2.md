@@ -10,6 +10,9 @@ carved wooden rollers with edges for ensuring crushing in mounted on jhonson mot
 
 ### c.Interaction aspect details
 
+Energy Interaction: power is supplied which makes jhonson motor rotates.
+
+
 ### d.Built subsytem image
 
 # Sprint2 TESTING PHASE.
