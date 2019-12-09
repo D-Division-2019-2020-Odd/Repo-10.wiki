@@ -14,6 +14,9 @@ Energy Interaction: power is supplied which makes jhonson motor rotate.
 
 Material Interaction: cup undergoes crushing due to interaction between rollers connected to jhonson motors and cup .
 
+
+Special Interaction : the base of subsystem 2 is connected to subsystem 3 using l clamps, nuts, bolts in order to form drawer.
+
 ### d.Built subsytem image
 
 # Sprint2 TESTING PHASE.
