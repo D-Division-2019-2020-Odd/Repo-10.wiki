@@ -9,7 +9,9 @@ SToring of cups
 foam sheet linkages forming  rectangular drawer  which is attached to small aluminium pipe as a handle to the drawer.
 
 ### c.Interaction aspect details
-   Material interaction : crushed cups are being collected in this subsystem. 
+ Material interaction : crushed cups are being collected in this subsystem.
+
+Special Interaction :  subsystem 3 is connected to subsystem 2 using l clamps, nuts. 
 ### d.Built subsytem image
 
 # Sprint3 TESTING PHASE.
