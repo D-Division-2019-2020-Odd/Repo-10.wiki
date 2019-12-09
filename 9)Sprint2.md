@@ -18,7 +18,7 @@ Material Interaction: cup undergoes crushing due to interaction between rollers 
 Special Interaction : the base of subsystem 2 is connected to subsystem 3 using l clamps, nuts, bolts in order to form drawer.
 
 ### d.Built subsytem image
-
+![crusher](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG_20191209_220848.jpg)
 # Sprint2 TESTING PHASE.
 
 ## FUNCTIONALITY TEST REPORT
