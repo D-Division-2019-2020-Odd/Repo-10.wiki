@@ -17,7 +17,7 @@ Data Interaction : data is sent by user and is recieved by bluetooth module with
 Special Interaction : The addition portion is being connected to the crushing portion using l clamps, nuts, bolts. 
 
 ### d.Built subsytem image
-
+![add cups](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG_20191209_220806.jpg)
 # Sprint1 TESTING PHASE.
 
 ## FUNCTIONALITY TEST REPORT
