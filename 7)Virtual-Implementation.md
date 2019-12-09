@@ -110,3 +110,4 @@ BATTERY SIZING : no battery used in our prototype.
 ZIP FOLDER OF 3D MODEL
 
 
+[3D ZIP FOLDER](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/EE_ODD_SEM_CP.zip)
