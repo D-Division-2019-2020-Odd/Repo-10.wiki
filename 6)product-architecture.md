@@ -62,7 +62,7 @@ STORING OF CUPS
 |Energy interaction|No|No|
 |Data interaction|No|No|
 |material interactions|Yes|Yes|
-|spatial interaction|Yes|Yes|
+|spatial interaction|No|Yes|
 
 
 
