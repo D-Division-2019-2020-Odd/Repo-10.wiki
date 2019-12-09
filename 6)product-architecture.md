@@ -1,7 +1,7 @@
 ###  1.CLUSTERING OF SUBFUNCTION AND FUNCTIONS INTO SUBSYSTEMS IN GLASSBOX/FUNCTION TREE
 
 
-
+![cos](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/Capture%20last.PNG)
 
 
 
