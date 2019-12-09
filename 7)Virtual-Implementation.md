@@ -97,5 +97,7 @@
 ![Entire system stateflow](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/entire%20system%20stateflow.PNG)
 
 ![entire system states](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/entire%20system%20stateflow%20in.PNG)
-
+MOTOR SIZING
+![ms1](https://github.com/D-Division-2019-2020-Odd/Repo-10/blob/master/IMG-20191206-WA0008.jpg)
+BATTERY SIZING : no battery used in our prototype.
 ZIP FOLDER OF 3D MODEL
