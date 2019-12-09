@@ -10,6 +10,9 @@ Acrylic sheet bent and structured in the required manner for adding cups with fo
 
 ### c.Interaction aspect details
 
+    Energy Interaction : power is being supplied Bluetooth module and servo sg-90.
+    Data Interaction : data is sent by user and is recieved by bluetooth module with the help of microcontroller.
+
 ### d.Built subsytem image
 
 # Sprint1 TESTING PHASE.
